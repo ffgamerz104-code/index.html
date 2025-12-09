@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Andy Web</title>
+</head>
+<body>
+    <h1>Hi! What's your name?</h1>
+    <input type="text" id="nameInput" placeholder="Enter your name">
+    <button onclick="greetUser()">Submit</button>
+    <p id="greeting"></p>
+
+    <script>
+        function greetUser() {
+            const name = document.getElementById("nameInput").value;
+            if (name) {
+                document.getElementById("greeting").textContent = `Welcome to my site, ${name}!`;
+            }
+        }
+    </script>
+</body>
+</html>
